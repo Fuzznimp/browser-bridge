@@ -1,0 +1,19 @@
+{
+  "manifest_version": 2,
+  "name": "browser-bridge",
+  "version": "1.0.0",
+  "description": "Exposes browser tabs to local scripts via native messaging.",
+  "permissions": [
+    "tabs",
+    "nativeMessaging"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "browser-bridge@local"
+    }
+  },
+  "background": {
+    "scripts": ["handler.js"],
+    "persistent": true
+  }
+}
